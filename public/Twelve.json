@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "title": "Wireless Headphone",
+    "companyName": "SoundMax",
+    "image": "https://picsum.photos/id/101/400/300",
+    "description": "High quality wireless headphone with noise cancellation.",
+    "size": 1,
+    "reviews": 120,
+    "ratingAvg": 4.5,
+    "downloads": 1540
+  },
+  {
+    "id": 2,
+    "title": "Smart Watch",
+    "companyName": "TimeTech",
+    "image": "https://picsum.photos/id/102/400/300",
+    "description": "Smart watch with health tracking features.",
+    "size": 1,
+    "reviews": 98,
+    "ratingAvg": 4.2,
+    "downloads": 2310
+  },
+  {
+    "id": 3,
+    "title": "Gaming Mouse",
+    "companyName": "ProGear",
+    "image": "https://picsum.photos/id/103/400/300",
+    "description": "RGB gaming mouse with high precision sensor.",
+    "size": 1,
+    "reviews": 76,
+    "ratingAvg": 4.3,
+    "downloads": 980
+  },
+  {
+    "id": 4,
+    "title": "Mechanical Keyboard",
+    "companyName": "KeyMaster",
+    "image": "https://picsum.photos/id/104/400/300",
+    "description": "Durable mechanical keyboard with blue switches.",
+    "size": 1,
+    "reviews": 64,
+    "ratingAvg": 4.6,
+    "downloads": 1120
+  },
+  {
+    "id": 5,
+    "title": "Bluetooth Speaker",
+    "companyName": "BeatBox",
+    "image": "https://picsum.photos/id/104/400/300",
+    "description": "Portable bluetooth speaker with deep bass.",
+    "size": 1,
+    "reviews": 89,
+    "ratingAvg": 4.4,
+    "downloads": 1760
+  },
+  {
+    "id": 6,
+    "title": "DSLR Camera",
+    "companyName": "PhotoPro",
+    "image": "https://picsum.photos/id/106/400/300",
+    "description": "Professional DSLR camera for photography.",
+    "size": 1,
+    "reviews": 45,
+    "ratingAvg": 4.7,
+    "downloads": 640
+  },
+  {
+    "id": 7,
+    "title": "Laptop Backpack",
+    "companyName": "CarryAll",
+    "image": "https://picsum.photos/id/107/400/300",
+    "description": "Waterproof backpack suitable for laptops.",
+    "size": 1,
+    "reviews": 52,
+    "ratingAvg": 4.1,
+    "downloads": 890
+  },
+  {
+    "id": 8,
+    "title": "Power Bank",
+    "companyName": "ChargeX",
+    "image": "https://picsum.photos/id/108/400/300",
+    "description": "Fast charging power bank with 20000mAh capacity.",
+    "size": 1,
+    "reviews": 110,
+    "ratingAvg": 4.5,
+    "downloads": 2640
+  },
+  {
+    "id": 9,
+    "title": "LED Monitor",
+    "companyName": "ViewPlus",
+    "image": "https://picsum.photos/id/109/400/300",
+    "description": "24-inch full HD LED monitor.",
+    "size": 1,
+    "reviews": 70,
+    "ratingAvg": 4.3,
+    "downloads": 1350
+  },
+  {
+    "id": 10,
+    "title": "Wireless Router",
+    "companyName": "NetFast",
+    "image": "https://picsum.photos/id/110/400/300",
+    "description": "High speed wireless router for home use.",
+    "size": 1,
+    "reviews": 60,
+    "ratingAvg": 4.2,
+    "downloads": 1210
+  },
+  {
+    "id": 11,
+    "title": "USB Microphone",
+    "companyName": "VoicePro",
+    "image": "https://picsum.photos/id/111/400/300",
+    "description": "Studio quality USB microphone for recording.",
+    "size": 1,
+    "reviews": 41,
+    "ratingAvg": 4.6,
+    "downloads": 720
+  },
+  {
+    "id": 12,
+    "title": "Smart TV",
+    "companyName": "VisionX",
+    "image": "https://picsum.photos/id/112/400/300",
+    "description": "43-inch smart TV with 4K resolution.",
+    "size": 1,
+    "reviews": 85,
+    "ratingAvg": 4.4,
+    "downloads": 1980
+  }
+]

@@ -1,0 +1,146 @@
+[
+  {
+    "image": "https://picsum.photos/400/300?random=3",
+    "title": "Fit Tracker Pro",
+    "companyName": "HealthSoft Ltd",
+    "id": 1,
+    "description": "Track workouts, calories, and daily fitness activities.",
+    "size": 45,
+    "reviews": 1280,
+    "ratingAvg": 4.6,
+    "downloads": 250000,
+    "ratings": [
+      { "name": "1 star", "count": 40 },
+      { "name": "2 star", "count": 60 },
+      { "name": "3 star", "count": 180 },
+      { "name": "4 star", "count": 420 },
+      { "name": "5 star", "count": 580 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/400/300?random=4",
+    "title": "Learn React",
+    "companyName": "Code Academy",
+    "id": 2,
+    "description": "Beginner-friendly React learning app.",
+    "size": 60,
+    "reviews": 980,
+    "ratingAvg": 4.4,
+    "downloads": 180000,
+    "ratings": [
+      { "name": "1 star", "count": 30 },
+      { "name": "2 star", "count": 55 },
+      { "name": "3 star", "count": 160 },
+      { "name": "4 star", "count": 350 },
+      { "name": "5 star", "count": 385 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/400/300?random=6",
+    "title": "Money Manager",
+    "companyName": "FinTech BD",
+    "id": 3,
+    "description": "Manage daily expenses and savings easily.",
+    "size": 32,
+    "reviews": 760,
+    "ratingAvg": 4.2,
+    "downloads": 120000,
+    "ratings": [
+      { "name": "1 star", "count": 25 },
+      { "name": "2 star", "count": 45 },
+      { "name": "3 star", "count": 140 },
+      { "name": "4 star", "count": 300 },
+      { "name": "5 star", "count": 250 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/400/300?random=7",
+    "title": "Daily Quran",
+    "companyName": "Islamic Apps",
+    "id": 4,
+    "description": "Read Quran with translation and audio.",
+    "size": 70,
+    "reviews": 2100,
+    "ratingAvg": 4.9,
+    "downloads": 500000,
+    "ratings": [
+      { "name": "1 star", "count": 10 },
+      { "name": "2 star", "count": 20 },
+      { "name": "3 star", "count": 70 },
+      { "name": "4 star", "count": 400 },
+      { "name": "5 star", "count": 1600 }
+    ]
+  },
+  {
+    "image":  "https://picsum.photos/400/300?random=1",
+    "title": "Photo Editor X",
+    "companyName": "Creative Lab",
+    "id": 5,
+    "description": "Advanced photo editing with filters.",
+    "size": 85,
+    "reviews": 1500,
+    "ratingAvg": 4.3,
+    "downloads": 300000,
+    "ratings": [
+      { "name": "1 star", "count": 50 },
+      { "name": "2 star", "count": 90 },
+      { "name": "3 star", "count": 260 },
+      { "name": "4 star", "count": 480 },
+      { "name": "5 star", "count": 620 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/400/300?random=1",
+    "title": "Weather Now",
+    "companyName": "SkyNet",
+    "id": 6,
+    "description": "Accurate real-time weather updates.",
+    "size": 28,
+    "reviews": 640,
+    "ratingAvg": 4.1,
+    "downloads": 95000,
+    "ratings": [
+      { "name": "1 star", "count": 35 },
+      { "name": "2 star", "count": 60 },
+      { "name": "3 star", "count": 170 },
+      { "name": "4 star", "count": 230 },
+      { "name": "5 star", "count": 145 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/400/300?random=2",
+    "title": "Task Planner",
+    "companyName": "Productive Inc",
+    "id": 7,
+    "description": "Plan and manage daily tasks efficiently.",
+    "size": 40,
+    "reviews": 890,
+    "ratingAvg": 4.5,
+    "downloads": 160000,
+    "ratings": [
+      { "name": "1 star", "count": 20 },
+      { "name": "2 star", "count": 40 },
+      { "name": "3 star", "count": 130 },
+      { "name": "4 star", "count": 320 },
+      { "name": "5 star", "count": 380 }
+    ]
+  },
+  {
+    "image": "https://picsum.photos/400/300?random=2",
+    "title": "Music Stream",
+    "companyName": "SoundWave",
+    "id": 8,
+    "description": "Stream millions of songs ad-free.",
+    "size": 95,
+    "reviews": 3000,
+    "ratingAvg": 4.7,
+    "downloads": 800000,
+    "ratings": [
+      { "name": "1 star", "count": 60 },
+      { "name": "2 star", "count": 90 },
+      { "name": "3 star", "count": 240 },
+      { "name": "4 star", "count": 800 },
+      { "name": "5 star", "count": 1810 }
+    ]
+  }
+]
